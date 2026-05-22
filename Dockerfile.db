@@ -1,0 +1,3 @@
+FROM mysql:8.0
+# This folder is special; MySQL runs any .sql file here on startup
+COPY ./db_init.sql /docker-entrypoint-initdb.d/
